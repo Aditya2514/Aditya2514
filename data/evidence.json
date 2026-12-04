@@ -1,8 +1,8 @@
 {
- "generated_at": "2026-12-03T07:19:30Z",
+ "generated_at": "2026-12-04T07:55:50Z",
  "repos": {
   "LexGuard": "2e6cb460aa9efabc2a51d3aa3c7aaf02849169a5",
-  "Pikina": "ba2ae048fa05442cbc1a6c83fc253384c8562f34",
+  "Pikina": "6e1373914eb8cb2ef4bedca6d1f30fec1f314930",
   "Noesis": "fde4e09283833cd25ec9e58777d0f6d74fa33bce",
   "Mobius": "fec1c089ead7dc6c91479c97c859c7f334f288ed",
   "BenchShield": "d1beb1b0ce341d6aac0860adc49e549554ab36b1",
@@ -26,15 +26,15 @@
    "line": 8
   },
   "Pikina#1": {
-   "sha": "ba2ae048fa05442cbc1a6c83fc253384c8562f34",
+   "sha": "6e1373914eb8cb2ef4bedca6d1f30fec1f314930",
    "line": 10
   },
   "Pikina#2": {
-   "sha": "ba2ae048fa05442cbc1a6c83fc253384c8562f34",
+   "sha": "6e1373914eb8cb2ef4bedca6d1f30fec1f314930",
    "line": 16
   },
   "Pikina#3": {
-   "sha": "ba2ae048fa05442cbc1a6c83fc253384c8562f34",
+   "sha": "6e1373914eb8cb2ef4bedca6d1f30fec1f314930",
    "line": 15
   },
   "Noesis#1": {
@@ -136,6 +136,12 @@
  },
  "recent": [
   {
+   "sha": "960230e5293b17cc8af1f520c024d655f90bf12a",
+   "date": "2026-11-20",
+   "subject": "phase5b: pikina-voice, voice from a compositor keybind (press to talk, press to stop)",
+   "repo": "Pikina"
+  },
+  {
    "sha": "6e20f1893497bedda998899b2b7e75abf543447a",
    "date": "2026-11-20",
    "subject": "phase5a: voice input in the terminal (whisper.cpp), with a no-mic file mode",
@@ -194,12 +200,6 @@
    "date": "2026-10-27",
    "subject": "docs: make DEPLOYMENT.md match the real Neon/Render setup",
    "repo": "HostelDesk"
-  },
-  {
-   "sha": "a1b73fa721aaa649689d0b1412fa3d13e56c6f09",
-   "date": "2026-10-22",
-   "subject": "feat: project switcher (\"work on <project>\") as the built-in workspace plugin",
-   "repo": "Pikina"
   },
   {
    "sha": "21e6e432e8653851d9680c458f8814e7e942b6e9",
@@ -418,8 +418,8 @@
    "readme_kb": 32
   },
   "Pikina": {
-   "tests": 287,
-   "test_files": 17,
+   "tests": 294,
+   "test_files": 18,
    "ci": 1,
    "docker": false,
    "license": true,
