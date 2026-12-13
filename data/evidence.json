@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T04:25:52Z",
+ "generated_at": "2026-12-13T21:35:06Z",
  "repos": {
   "LexGuard": "2e6cb460aa9efabc2a51d3aa3c7aaf02849169a5",
   "Pikina": "6e1373914eb8cb2ef4bedca6d1f30fec1f314930",
@@ -496,6 +496,16 @@
    "adrs": 0,
    "docs": 0,
    "readme_kb": 0
+  },
+  "vhsm-qnx": {
+   "tests": 0,
+   "test_files": 0,
+   "ci": 0,
+   "docker": false,
+   "license": true,
+   "adrs": 0,
+   "docs": 4,
+   "readme_kb": 18
   }
  },
  "live": {
@@ -503,9 +513,9 @@
   "Naukri": true
  },
  "rhythm": {
-  "commits": 402,
-  "repos": 14,
-  "active_days": 44,
+  "commits": 407,
+  "repos": 15,
+  "active_days": 45,
   "since": "Jan 2026",
   "hours": [
    6,
@@ -525,10 +535,10 @@
    16,
    35,
    35,
-   36,
-   22,
+   38,
    23,
-   14,
+   24,
+   15,
    21,
    7,
    7
@@ -708,10 +718,10 @@
     2,
     8,
     14,
-    12,
-    9,
-    9,
-    5,
+    14,
+    10,
+    10,
+    6,
     1,
     0,
     0
@@ -719,12 +729,12 @@
   ],
   "chronotype": "Afternoon Climber",
   "line": "38% of my commits land between 11:00 and 17:00 IST.",
-  "night": 0.179,
-  "weekend": 0.226,
+  "night": 0.177,
+  "weekend": 0.236,
   "focus": [
    15,
    18,
-   106
+   108
   ],
   "peak_hour": 17,
   "deep": {
@@ -805,9 +815,9 @@
    19
   ],
   "latest": {
-   "repo": "apex-midnight-pass",
-   "subject": "README: plain Markdown so the Devvit app listing renders it",
-   "when": "09 Dec 02:38 IST"
+   "repo": "vhsm-qnx",
+   "subject": "Makefile: run-stress comment says SecOC at the 10 ms demo interval",
+   "when": "13 Dec 20:08 IST"
   }
  }
 }
